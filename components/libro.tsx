@@ -66,26 +66,25 @@ function PaginaCasa() {
           <span className="esquinero inf-izq" />
           <span className="esquinero inf-der" />
           <Image
-            src="/img/brasa-pinza.webp"
-            alt="Un corte de carne grueso sobre la parrilla, con llamas debajo y una pinza de metal dándolo vuelta"
+            src="/img/salon.webp"
+            alt="El salón en penumbra: mesas con manteles blancos, velas encendidas y una pared de ladrillo con un cuadro"
             width={900}
             height={1200}
-            priority
             sizes="(min-width: 768px) 360px, 38vw"
             className="block aspect-[3/4] w-full object-cover"
           />
         </figure>
         <p className="mt-1 max-w-[16ch] font-mano text-[1rem] leading-[1.75] text-tiza-2 md:mt-10 md:text-[1.35rem]">
-          la carne, el pan, las verduras y hasta el postre: todo pasa por la brasa
+          ¿querés la mesa junto al fuego? pedila en la nota
         </p>
       </div>
 
       <div>
-        <h1 className="font-display text-[3rem] leading-[0.9] font-normal tracking-[-0.02em] text-tiza sm:text-[4.5rem] md:text-[6rem]">
-          Ascua
-        </h1>
-        <p className="mt-3 max-w-[34ch] text-[1.05rem] leading-snug text-tiza-2 italic md:mt-4 md:text-[1.3rem]">
-          Fuegos y barra de autor en Pichincha, Rosario.
+        <h2 className="font-display text-[2.6rem] leading-[0.95] font-normal tracking-[-0.02em] text-tiza text-balance sm:text-[3.6rem] md:text-[4.6rem]">
+          Reservá tu mesa
+        </h2>
+        <p className="mt-3 max-w-[36ch] text-[1.05rem] leading-snug text-tiza-2 italic md:mt-4 md:text-[1.25rem]">
+          Elegí el turno en la hoja del día y anotate. La confirmación es al instante.
         </p>
         <dl className="mt-4 flex flex-wrap gap-x-8 gap-y-1 border-t border-[var(--regla)] pt-4 text-[0.95rem] text-tiza-2 md:mt-8">
           <div className="flex gap-2">

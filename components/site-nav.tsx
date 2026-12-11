@@ -16,7 +16,7 @@ export function SiteNav() {
   const [abierto, setAbierto] = useState(false);
 
   useEffect(() => {
-    const alScroll = () => setBajo(window.scrollY > 16);
+    const alScroll = () => setBajo(window.scrollY > window.innerHeight * 0.75);
     alScroll();
     window.addEventListener("scroll", alScroll, { passive: true });
     return () => window.removeEventListener("scroll", alScroll);
@@ -36,7 +36,7 @@ export function SiteNav() {
       }`}
     >
       <nav aria-label="Principal" className="mx-auto flex h-14 max-w-[1400px] items-center justify-between px-4 md:h-16 md:px-7">
-        <a href="#reservar" className="font-display text-[1.6rem] leading-none text-tiza no-underline">
+        <a href="#inicio" className="font-display text-[1.6rem] leading-none text-tiza no-underline">
           Ascua
         </a>
         <ul className="hidden items-center gap-8 lg:flex">

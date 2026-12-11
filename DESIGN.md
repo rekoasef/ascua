@@ -127,7 +127,7 @@ components:
 
 **Creative North Star: "The Maître's Book"**
 
-Every surface is a page of the house's reservation book. Bottle-green bookcloth (the tela) is the cover and binding; black album pages (the hoja) carry the content; gold ink rules the columns and prints the heads; white pencil writes the names; photographs are pasted in with paper corners. The reader books by writing on tonight's free line, and the staff panel is the same book read by night. Nothing floats above the book: no cards, no hero overlay, no detached widgets.
+Every surface is a page of the house's reservation book. Bottle-green bookcloth (the tela) is the cover and binding; black album pages (the hoja) carry the content; gold ink rules the columns and prints the heads; white pencil writes the names; photographs are pasted in with paper corners. The reader books by writing on tonight's free line, and the staff panel is the same book read by night. Nothing floats above the book: no cards, no hero overlay, no detached widgets. The one exception is the cover (portada): before the book opens, the first viewport is the bare bookcloth with the wordmark, one plate and the hours, so the visitor meets the house before the reservation book (#reservar), which comes after La casa.
 
 The density is that of a working ledger: ruled lines at a steady interval, tabular numerals, short italic notes in the margin. Display type is a high-contrast Didone used large and sparingly; text is a bookish serif; handwriting appears only where a person would actually write. Color is almost entirely black, green and gold. One ember orange, the brasa, marks what is live right now.
 
@@ -173,13 +173,13 @@ A near-black album page inside bottle-green cloth, lit by gold ink and one ember
 **Character:** a printed Didone masthead, a literary text face, and a maître's pencil. Spectral sets old-style figures in prose (`onum` on body) and switches to lining tabular figures wherever a number is data.
 
 ### Hierarchy
-- **Display** (400, 3rem mobile / 4.5rem sm / 6rem desktop, 0.9): the "Ascua" wordmark on the open book only.
+- **Display** (400, 5rem mobile / 6.5rem sm / 9rem desktop, 0.85, -0.03em): the "Ascua" wordmark on the cover only.
 - **Headline** (400, 2.6rem mobile / 3.8rem desktop, 1 to 1.02, -0.015em): section titles; the day name on tonight's page (2.4rem / 3.25rem). Sentence case, balanced, max about 14ch for sentence headlines.
 - **Title** (400, 1.6rem): ledger section heads (carta courses, barra, panel turns), set italic in pale gold over the double rule; dish names at 1.3-1.4rem in tiza; house rules at 1.3rem in pale gold.
 - **Body** (400, 1.05-1.18rem, 1.375-1.65): prose at 1.18rem/1.65 capped at 44-52ch; dish details italic 1.02rem capped at 56ch; notes 0.9-0.95rem in tiza-3.
 - **Figures** (Spectral lining tabular, `.cifras`): slot times (in Bodoni at 1.5-1.7rem), free-seat numerals (1.45-1.6rem), party size (1.9rem), prices, phone numbers, codes.
 - **Label** (400, 0.8-0.9rem, all-small-caps, 0.08em tracking, `.versalitas`): column heads (Turno, Anotados, Lugares), field labels, definition terms, the stamp's "Reserva". Always gold.
-- **Hand** (La Belle Aurore, 1.1-1.5rem): guest names on lines, photo captions, the sensory line on the house page, and the closing "anotate en el libro de esta noche" link.
+- **Hand** (La Belle Aurore, 1.1-1.5rem): guest names on lines, photo captions, the "fuegos y barra de autor" line on the cover (1.6-2rem, pale gold), the note on the book's house page, and the closing "anotate en el libro de esta noche" link.
 
 ### Named Rules
 **The Ledger Figure Rule.** Any number a reader compares or copies (time, seats, price, phone, code, count) is set with lining tabular figures. Bodoni's hairline 1 is never used for counts.
@@ -234,6 +234,9 @@ Corners are nearly square. Pages round to 4px on their outer corners only (the f
 ### Navigation
 - Fixed band, wordmark in Bodoni at 1.6rem left, five Spectral links (tiza-2, hover pale gold) from lg, the outline "Reservar" stamp right. Under lg a line-icon menu opens a ruled list of Bodoni 1.5rem links. Transparent over cloth, hoja 95% with a blur and hairline once scrolled.
 
+### Cover Plate
+A top-down round plate masked to a circle (soft drop shadow, no border) inside a 1px gold ring set 5% outside it. The ring draws once on load (1.8s, ink ease); the plate turns one revolution every 240s. Both are off under reduced motion. Beside it, the wordmark column; beneath, a ruled four-cell hours row (small-caps day, lining-figure hours, regla dividers).
+
 ### Slot Line (signature)
 The reservation row. Time in Bodoni lining figures, guest names in handwriting with their party size in small tiza-3 figures, free seats in pale gold with a small italic state ("anotarme", "completo", "ya pasó", "no entran 3"). Free lines are buttons: hover tints with 6% gold and nudges the arrow; the open line turns its time and state pale ember on a 9% ember tint and expands in place (500ms, ink ease) into the ruled form. Lines that cannot take the party are plain text in tiza-3.
 
@@ -244,7 +247,7 @@ Fixed-position numerals that change by cross-fade: the old digit blurs out upwar
 A newly booked name is drawn on left to right with a clip reveal (1.4s, after 350ms). The confirmation stamp lands 1.6s later: 2px gold frame, small-caps "Reserva", code in lining figures, rotated -4 degrees, settling from 1.35x scale and blur.
 
 ### Ledger Entry (carta / barra)
-Dish name in Bodoni, optional italic gold note, a dotted regla-fuerte leader to the price in pale-gold lining figures, italic detail beneath, a regla hairline under each entry. Course heads are italic pale-gold titles on the double rule.
+Dish name in Bodoni, optional italic gold note, italic detail beneath, a regla hairline under each entry. No prices (client decision): the carta shows what each dish is, not what it costs. Course heads are italic pale-gold titles on the double rule.
 
 ## Do's and Don'ts
 

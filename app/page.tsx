@@ -2,16 +2,18 @@ import Image from "next/image";
 import Link from "next/link";
 import { DiasSemana } from "@/components/dias-semana";
 import { Libro } from "@/components/libro";
+import { Portada } from "@/components/portada";
 import { SiteNav } from "@/components/site-nav";
-import { BARRA, CARTA, type Plato, precio } from "@/lib/carta";
+import { BARRA, CARTA, type Plato } from "@/lib/carta";
 
 export default function Home() {
   return (
     <>
       <SiteNav />
       <main>
-        <Libro />
+        <Portada />
         <LaCasa />
+        <Libro />
         <Carta />
         <Barra />
         <Horarios />
@@ -114,14 +116,10 @@ function LaCasa() {
 function Renglon({ plato }: { plato: Plato }) {
   return (
     <li className="border-b border-[var(--regla)] py-4">
-      <div className="flex items-baseline gap-3">
-        <span className="font-display text-[1.3rem] leading-snug text-tiza md:text-[1.4rem]">
-          {plato.nombre}
-          {plato.nota && <span className="ml-2 font-texto text-[0.9rem] text-oro italic">{plato.nota}</span>}
-        </span>
-        <span aria-hidden className="min-w-6 flex-1 translate-y-[-0.3em] border-b border-dotted border-[var(--regla-fuerte)]" />
-        <span className="cifras shrink-0 text-[1.1rem] text-oro-claro">{precio(plato.precio)}</span>
-      </div>
+      <p className="font-display text-[1.3rem] leading-snug text-tiza md:text-[1.4rem]">
+        {plato.nombre}
+        {plato.nota && <span className="ml-2 font-texto text-[0.9rem] text-oro italic">{plato.nota}</span>}
+      </p>
       <p className="mt-1 max-w-[56ch] text-[1.02rem] leading-snug text-tiza-2 italic">{plato.detalle}</p>
     </li>
   );
@@ -134,7 +132,7 @@ function Carta() {
         <div className="lg:col-span-7">
           <h2 className="font-display text-[2.6rem] leading-none font-normal tracking-[-0.015em] text-tiza md:text-[3.8rem]">La carta</h2>
           <p className="mt-4 max-w-[48ch] text-[1.08rem] text-tiza-3 italic">
-            Carta de muestra: cambia con la temporada y los precios son de ejemplo.
+            Carta de muestra: cambia con la temporada.
           </p>
           <div className="mt-12 space-y-14">
             {CARTA.map((s) => (
@@ -155,14 +153,14 @@ function Carta() {
         <div className="lg:col-span-5">
           <div className="flex flex-col items-center gap-16 lg:sticky lg:top-28 lg:pt-28">
             <FotoPegada
-              src="/img/plato-postre.webp"
-              alt="Plato negro visto desde arriba con frutillas cortadas y hilos de chocolate"
-              ancho={1800}
-              alto={1168}
-              sizes="(min-width: 1024px) 420px, 82vw"
+              src="/img/plato-bife.webp"
+              alt="Un bife grueso cortado al medio, tostado por fuera y rosado por dentro, sobre hojas verdes"
+              ancho={1500}
+              alto={2000}
+              sizes="(min-width: 1024px) 340px, 70vw"
               giro={-1.5}
-              leyenda="frutillas, chocolate y la última brasa"
-              className="w-[86%] max-w-[440px]"
+              leyenda="ojo de bife, recién cortado"
+              className="w-[72%] max-w-[340px]"
             />
             <FotoPegada
               src="/img/plato-hierro.webp"
@@ -342,7 +340,7 @@ function Pie() {
         <div>
           <p className="font-display text-[2.2rem] leading-none text-tiza">Ascua</p>
           <p className="mt-3 max-w-[52ch] text-[0.98rem] leading-relaxed text-tiza-2">
-            Sitio de muestra. Ascua es un restaurante ficticio: la carta, los precios y las reservas son de demostración. Fotos de
+            Sitio de muestra. Ascua es un restaurante ficticio: la carta y las reservas son de demostración. Fotos de
             Unsplash.
           </p>
         </div>
