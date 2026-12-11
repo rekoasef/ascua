@@ -1,0 +1,162 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-display: var(--font-bodoni);
+  --font-texto: var(--font-spectral);
+  --font-mano: var(--font-mano);
+
+  /* Tapa: tela verde botella */
+  --color-tela: #0b2017;
+  --color-tela-2: #143026;
+  --color-tela-3: #1c3d31;
+
+  /* Páginas negras de álbum */
+  --color-hoja: #090a08;
+  --color-hoja-2: #121410;
+  --color-hoja-3: #1b1d18;
+
+  /* Tinta dorada */
+  --color-oro: #c9a45c;
+  --color-oro-claro: #e3c78c;
+  --color-oro-oscuro: #8a6f3c;
+
+  /* Lápiz blanco */
+  --color-tiza: #ece4d2;
+  --color-tiza-2: #bdb4a1;
+  --color-tiza-3: #8f8879;
+
+  /* La brasa: solo para lo activo */
+  --color-brasa: #e2622b;
+  --color-brasa-claro: #f2894f;
+
+  --ease-tinta: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+:root {
+  --regla: color-mix(in oklab, var(--color-oro) 30%, transparent);
+  --regla-fuerte: color-mix(in oklab, var(--color-oro) 62%, transparent);
+  --grano: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .045 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  color-scheme: dark;
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    scroll-behavior: auto;
+  }
+}
+
+html {
+  scroll-padding-top: 5rem;
+}
+
+body {
+  font-feature-settings: "kern", "liga", "onum";
+}
+
+/* Tela de la tapa: trama + grano */
+.tela {
+  background-color: var(--color-tela);
+  background-image:
+    var(--grano),
+    repeating-linear-gradient(0deg, rgb(214 230 200 / 0.016) 0 1px, transparent 1px 3px),
+    repeating-linear-gradient(90deg, rgb(0 0 0 / 0.12) 0 1px, transparent 1px 3px);
+}
+
+/* Hoja negra de álbum */
+.hoja {
+  background-color: var(--color-hoja);
+  background-image: var(--grano);
+}
+
+/* Canto de las páginas: el grosor del libro, solo con la doble página abierta */
+@media (min-width: 768px) {
+  .canto-izq {
+    box-shadow: -1px 0 0 #2a2b23, -3px 0 0 #0c0d0b, -4px 0 0 #25261f, -6px 0 0 #0c0d0b, -7px 0 0 #20211a;
+  }
+  .canto-der {
+    box-shadow: 1px 0 0 #2a2b23, 3px 0 0 #0c0d0b, 4px 0 0 #25261f, 6px 0 0 #0c0d0b, 7px 0 0 #20211a;
+  }
+}
+
+/* Números de libro contable */
+.cifras {
+  font-feature-settings: "lnum", "tnum";
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+.versalitas {
+  font-variant-caps: all-small-caps;
+  letter-spacing: 0.08em;
+}
+
+/* Esquineros de foto pegada */
+.pegada {
+  position: relative;
+  box-shadow:
+    0 1px 1px rgb(0 0 0 / 0.5),
+    0 10px 24px -8px rgb(0 0 0 / 0.75);
+}
+.pegada > .esquinero {
+  position: absolute;
+  width: 1.6rem;
+  height: 1.6rem;
+  background: linear-gradient(135deg, #2b2c25 0%, #17181400 160%), #131410;
+  filter: drop-shadow(0 1px 1.5px rgb(0 0 0 / 0.7));
+  z-index: 2;
+}
+.esquinero.sup-izq {
+  top: -0.35rem;
+  left: -0.35rem;
+  clip-path: polygon(0 0, 100% 0, 0 100%);
+}
+.esquinero.sup-der {
+  top: -0.35rem;
+  right: -0.35rem;
+  clip-path: polygon(0 0, 100% 0, 100% 100%);
+}
+.esquinero.inf-izq {
+  bottom: -0.35rem;
+  left: -0.35rem;
+  clip-path: polygon(0 0, 100% 100%, 0 100%);
+}
+.esquinero.inf-der {
+  bottom: -0.35rem;
+  right: -0.35rem;
+  clip-path: polygon(100% 0, 100% 100%, 0 100%);
+}
+
+@layer base {
+  /* Superficies del navegador */
+  ::selection {
+    background: var(--color-oro);
+    color: var(--color-hoja);
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-oro-oscuro) var(--color-hoja);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-oro-claro);
+    outline-offset: 3px;
+  }
+
+  input,
+  textarea,
+  select {
+    caret-color: var(--color-brasa-claro);
+  }
+
+  input::placeholder,
+  textarea::placeholder {
+    color: var(--color-tiza-3);
+    opacity: 1;
+  }
+
+  a {
+    text-underline-offset: 0.22em;
+    text-decoration-thickness: 1px;
+  }
+}

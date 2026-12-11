@@ -1,0 +1,475 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "title": "Design System: Ascua",
+  "extensions": {
+    "colorMeta": {
+      "tela": {
+        "role": "neutral",
+        "displayName": "Bookcloth Green",
+        "canonical": "#0b2017",
+        "tonalRamp": [
+          "#0f1915",
+          "#203c30",
+          "#306951",
+          "#3c9a72",
+          "#58c194",
+          "#8ecdb2",
+          "#c3dfd3",
+          "#ecf3f0"
+        ]
+      },
+      "tela-2": {
+        "role": "neutral",
+        "displayName": "Bookcloth Green, Lifted",
+        "canonical": "#143026",
+        "tonalRamp": [
+          "#101916",
+          "#223a31",
+          "#356453",
+          "#439376",
+          "#60b999",
+          "#93c8b5",
+          "#c5ddd4",
+          "#edf3f1"
+        ]
+      },
+      "tela-3": {
+        "role": "neutral",
+        "displayName": "Bookcloth Green, Worn",
+        "canonical": "#1c3d31",
+        "tonalRamp": [
+          "#111815",
+          "#233831",
+          "#376252",
+          "#478f75",
+          "#64b497",
+          "#96c5b4",
+          "#c7dcd4",
+          "#edf2f0"
+        ]
+      },
+      "hoja": {
+        "role": "neutral",
+        "displayName": "Album Black",
+        "canonical": "#090a08",
+        "tonalRamp": [
+          "#141613",
+          "#2e312b",
+          "#4c5346",
+          "#6b7660",
+          "#8c9880",
+          "#adb5a6",
+          "#d1d4ce",
+          "#f0f1ef"
+        ]
+      },
+      "hoja-2": {
+        "role": "neutral",
+        "displayName": "Album Black, Inset",
+        "canonical": "#121410",
+        "tonalRamp": [
+          "#141613",
+          "#2e312b",
+          "#4c5346",
+          "#6b7660",
+          "#8c9880",
+          "#adb5a6",
+          "#d1d4ce",
+          "#f0f1ef"
+        ]
+      },
+      "hoja-3": {
+        "role": "neutral",
+        "displayName": "Album Black, Raised",
+        "canonical": "#1b1d18",
+        "tonalRamp": [
+          "#151513",
+          "#2e312b",
+          "#4e5247",
+          "#6d7462",
+          "#8e9682",
+          "#afb3a7",
+          "#d2d4ce",
+          "#f0f0ef"
+        ]
+      },
+      "oro": {
+        "role": "primary",
+        "displayName": "Gold Ink",
+        "canonical": "#c9a45c",
+        "tonalRamp": [
+          "#19160f",
+          "#3c3220",
+          "#6a562f",
+          "#9c7b3a",
+          "#c29e56",
+          "#ceb88d",
+          "#dfd6c3",
+          "#f3f1ec"
+        ]
+      },
+      "oro-claro": {
+        "role": "primary",
+        "displayName": "Pale Gold",
+        "canonical": "#e3c78c",
+        "tonalRamp": [
+          "#1b170e",
+          "#3f341d",
+          "#705929",
+          "#a68030",
+          "#cea44b",
+          "#d4bb86",
+          "#e2d7c0",
+          "#f4f1eb"
+        ]
+      },
+      "oro-oscuro": {
+        "role": "primary",
+        "displayName": "Dark Gold",
+        "canonical": "#8a6f3c",
+        "tonalRamp": [
+          "#181610",
+          "#393123",
+          "#635436",
+          "#917745",
+          "#b79962",
+          "#c7b594",
+          "#dcd5c6",
+          "#f3f1ed"
+        ]
+      },
+      "tiza": {
+        "role": "neutral",
+        "displayName": "White Pencil",
+        "canonical": "#ece4d2",
+        "tonalRamp": [
+          "#191610",
+          "#393222",
+          "#645635",
+          "#927a44",
+          "#b89d60",
+          "#c7b793",
+          "#ddd6c6",
+          "#f3f1ed"
+        ]
+      },
+      "tiza-2": {
+        "role": "neutral",
+        "displayName": "Pencil Grey",
+        "canonical": "#bdb4a1",
+        "tonalRamp": [
+          "#161513",
+          "#333029",
+          "#575042",
+          "#7c715a",
+          "#9f9379",
+          "#b9b1a2",
+          "#d6d3cc",
+          "#f1f0ee"
+        ]
+      },
+      "tiza-3": {
+        "role": "neutral",
+        "displayName": "Faint Pencil",
+        "canonical": "#8f8879",
+        "tonalRamp": [
+          "#151513",
+          "#302f2b",
+          "#524e47",
+          "#746e62",
+          "#969083",
+          "#b3afa8",
+          "#d4d2cf",
+          "#f0f0ef"
+        ]
+      },
+      "brasa": {
+        "role": "secondary",
+        "displayName": "Ember",
+        "canonical": "#e2622b",
+        "tonalRamp": [
+          "#1c110d",
+          "#432518",
+          "#793b20",
+          "#b54e22",
+          "#de6c3a",
+          "#de9a7d",
+          "#e7c9bc",
+          "#f5eeea"
+        ]
+      },
+      "brasa-claro": {
+        "role": "secondary",
+        "displayName": "Pale Ember",
+        "canonical": "#f2894f",
+        "tonalRamp": [
+          "#1d120c",
+          "#462716",
+          "#7f3e1a",
+          "#bf5318",
+          "#e9712f",
+          "#e59d76",
+          "#e9cab9",
+          "#f6eee9"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Wordmark",
+        "purpose": "The Ascua wordmark on the open book only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section titles and tonight's day name."
+      },
+      "title": {
+        "displayName": "Ledger Head",
+        "purpose": "Italic pale-gold course and turn heads on the double rule."
+      },
+      "title-sm": {
+        "displayName": "Entry",
+        "purpose": "Dish names and house rules."
+      },
+      "body-lg": {
+        "displayName": "Prose",
+        "purpose": "Section prose, 44-52ch."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Forms, notes, details; old-style figures in prose."
+      },
+      "figures": {
+        "displayName": "Ledger Figures",
+        "purpose": "Seats, party size, prices, codes: lining tabular."
+      },
+      "label": {
+        "displayName": "Small Caps",
+        "purpose": "Column heads, field labels, terms; always gold."
+      },
+      "hand": {
+        "displayName": "Pencil",
+        "purpose": "Guest names, photo captions, one marginal note."
+      }
+    },
+    "shadows": [
+      {
+        "name": "pasted-photo",
+        "value": "0 1px 1px rgb(0 0 0 / 0.5), 0 10px 24px -8px rgb(0 0 0 / 0.75)",
+        "purpose": "Every pasted photograph."
+      },
+      {
+        "name": "paper-corner",
+        "value": "drop-shadow(0 1px 1.5px rgb(0 0 0 / 0.7))",
+        "purpose": "Filter on the triangular photo corners."
+      },
+      {
+        "name": "page-edge-left",
+        "value": "-1px 0 0 #2a2b23, -3px 0 0 #0c0d0b, -4px 0 0 #25261f, -6px 0 0 #0c0d0b, -7px 0 0 #20211a",
+        "purpose": "Left page thickness on an open spread, md+."
+      },
+      {
+        "name": "page-edge-right",
+        "value": "1px 0 0 #2a2b23, 3px 0 0 #0c0d0b, 4px 0 0 #25261f, 6px 0 0 #0c0d0b, 7px 0 0 #20211a",
+        "purpose": "Right page thickness on an open spread, md+."
+      },
+      {
+        "name": "gutter",
+        "value": "linear-gradient(90deg, transparent 0%, rgb(0 0 0 / 0.55) 46%, rgb(0 0 0 / 0.85) 50%, rgb(0 0 0 / 0.5) 54%, transparent 100%)",
+        "purpose": "64px fold shadow between two pages."
+      },
+      {
+        "name": "nav-hairline",
+        "value": "0 1px 0 var(--regla)",
+        "purpose": "Scrolled nav band."
+      },
+      {
+        "name": "field-focus",
+        "value": "0 1px 0 var(--color-oro-claro)",
+        "purpose": "Doubles the underline of a focused field."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-tinta",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Default ink ease for every state change."
+      },
+      {
+        "name": "line-open",
+        "value": "500ms ease-tinta, height + opacity",
+        "purpose": "A slot line opening into its form."
+      },
+      {
+        "name": "numeral-swap",
+        "value": "380ms ease-tinta, opacity + blur(6px) + 0.18em y",
+        "purpose": "Seat and party-size numerals cross-fading in place."
+      },
+      {
+        "name": "name-write",
+        "value": "1400ms cubic-bezier(0.45, 0.05, 0.35, 1), 350ms delay, clip-path reveal left to right",
+        "purpose": "A newly booked name being written on the line."
+      },
+      {
+        "name": "stamp-land",
+        "value": "450ms ease-tinta, 1600ms delay, scale 1.35 to 1 + blur(4px)",
+        "purpose": "The reservation stamp landing."
+      },
+      {
+        "name": "state",
+        "value": "300ms",
+        "purpose": "Hover and color transitions on controls."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "opacity only or none",
+        "purpose": "Show the written state directly."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Gold stamp for the one commit action of a form (Anotar en el libro).",
+      "html": "<button class=\"ds-btn-primary\">Anotar en el libro</button>",
+      "css": ".ds-btn-primary{font-family:var(--font-texto),'Spectral',Georgia,serif;background:var(--color-oro,#c9a45c);color:var(--color-hoja,#090a08);border:0;border-radius:3px;padding:12px 24px;font-size:1.05rem;font-weight:500;cursor:pointer;transition:background-color .3s cubic-bezier(.16,1,.3,1),transform .3s cubic-bezier(.16,1,.3,1)}.ds-btn-primary:hover{background:var(--color-oro-claro,#e3c78c)}.ds-btn-primary:active{transform:scale(.98)}.ds-btn-primary:focus-visible{outline:2px solid var(--color-oro-claro,#e3c78c);outline-offset:3px}"
+    },
+    {
+      "name": "Outline Stamp",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Secondary stamped action: nav Reservar, Agregar al calendario.",
+      "html": "<button class=\"ds-btn-outline\">Reservar</button>",
+      "css": ".ds-btn-outline{font-family:var(--font-texto),'Spectral',Georgia,serif;background:transparent;color:var(--color-oro-claro,#e3c78c);border:1px solid var(--color-oro,#c9a45c);border-radius:3px;padding:6px 16px;font-size:1rem;cursor:pointer;transition:background-color .3s,color .3s}.ds-btn-outline:hover{background:var(--color-oro,#c9a45c);color:var(--color-hoja,#090a08)}.ds-btn-outline:focus-visible{outline:2px solid var(--color-oro-claro,#e3c78c);outline-offset:3px}"
+    },
+    {
+      "name": "Round Icon Button",
+      "kind": "button",
+      "refersTo": "button-icon",
+      "description": "The only round control: day arrows, calendar, party-size stepper.",
+      "html": "<button class=\"ds-btn-icon\" aria-label=\"Día siguiente\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m9 18 6-6-6-6\"/></svg></button>",
+      "css": ".ds-btn-icon{display:grid;place-items:center;width:40px;height:40px;border-radius:9999px;background:transparent;border:1px solid color-mix(in oklab,#c9a45c 62%,transparent);color:var(--color-oro-claro,#e3c78c);cursor:pointer;transition:background-color .3s,color .3s,border-color .3s}.ds-btn-icon:hover{background:var(--color-oro,#c9a45c);border-color:var(--color-oro,#c9a45c);color:var(--color-hoja,#090a08)}.ds-btn-icon:focus-visible{outline:2px solid var(--color-oro-claro,#e3c78c);outline-offset:3px}"
+    },
+    {
+      "name": "Occasion Chip",
+      "kind": "chip",
+      "refersTo": "chip-choice",
+      "description": "Single-choice stamp (occasion, panel status filter); selected fills gold.",
+      "html": "<div class=\"ds-chips\"><button class=\"ds-chip\" aria-pressed=\"true\">Cumpleaños</button><button class=\"ds-chip\" aria-pressed=\"false\">Aniversario</button></div>",
+      "css": ".ds-chips{display:flex;gap:8px;flex-wrap:wrap}.ds-chip{font-family:var(--font-texto),'Spectral',Georgia,serif;background:transparent;color:var(--color-tiza-2,#bdb4a1);border:1px solid color-mix(in oklab,#c9a45c 30%,transparent);border-radius:3px;padding:6px 14px;font-size:.95rem;cursor:pointer;transition:border-color .3s,background-color .3s,color .3s}.ds-chip:hover{border-color:var(--color-oro,#c9a45c)}.ds-chip[aria-pressed=true]{background:var(--color-oro,#c9a45c);border-color:var(--color-oro,#c9a45c);color:var(--color-hoja,#090a08)}.ds-chip:focus-visible{outline:2px solid var(--color-oro-claro,#e3c78c);outline-offset:2px}"
+    },
+    {
+      "name": "Pen-Ruled Field",
+      "kind": "input",
+      "refersTo": "input-ruled",
+      "description": "Boxless field on a gold underline with a small-caps gold label.",
+      "html": "<label class=\"ds-field\"><span class=\"ds-field-label\">Nombre y apellido</span><input class=\"ds-input\" placeholder=\"Como figura en el libro\"></label>",
+      "css": ".ds-field{display:block;font-family:var(--font-texto),'Spectral',Georgia,serif;}.ds-field-label{display:block;color:var(--color-oro,#c9a45c);font-size:.85rem;font-variant-caps:all-small-caps;letter-spacing:.08em}.ds-input{font-family:var(--font-texto),'Spectral',Georgia,serif;width:100%;background:transparent;border:0;border-bottom:1px solid color-mix(in oklab,#c9a45c 62%,transparent);padding:4px 0 8px;font-size:1.1rem;color:var(--color-tiza,#ece4d2);caret-color:var(--color-brasa-claro,#f2894f);outline:none;transition:border-color .3s}.ds-input::placeholder{color:var(--color-tiza-3,#8f8879)}.ds-input:focus{border-bottom-color:var(--color-oro-claro,#e3c78c);box-shadow:0 1px 0 var(--color-oro-claro,#e3c78c)}.ds-input[aria-invalid=true]{border-bottom-color:var(--color-brasa-claro,#f2894f)}"
+    },
+    {
+      "name": "Site Nav",
+      "kind": "nav",
+      "refersTo": "",
+      "description": "Fixed band, Bodoni wordmark, Spectral links, outline Reservar stamp; hoja 95% once scrolled.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-nav-mark\" href=\"#\">Ascua</a><ul class=\"ds-nav-links\"><li><a href=\"#\">La casa</a></li><li><a href=\"#\">Carta</a></li><li><a href=\"#\">Barra</a></li><li><a href=\"#\">Horarios</a></li></ul><a class=\"ds-nav-cta\" href=\"#\">Reservar</a></nav>",
+      "css": ".ds-nav{display:flex;align-items:center;justify-content:space-between;height:64px;padding:0 28px;background:rgb(9 10 8 / .95);box-shadow:0 1px 0 color-mix(in oklab,#c9a45c 30%,transparent);font-family:var(--font-texto),'Spectral',Georgia,serif;}.ds-nav-mark{font-family:var(--font-display),'Bodoni Moda',Georgia,serif;font-size:1.6rem;line-height:1;color:var(--color-tiza,#ece4d2);text-decoration:none}.ds-nav-links{display:flex;gap:32px;list-style:none;margin:0;padding:0}.ds-nav-links a{color:var(--color-tiza-2,#bdb4a1);text-decoration:none;font-size:1.02rem;transition:color .3s}.ds-nav-links a:hover{color:var(--color-oro-claro,#e3c78c)}.ds-nav-cta{border:1px solid var(--color-oro,#c9a45c);border-radius:3px;padding:6px 16px;color:var(--color-oro-claro,#e3c78c);text-decoration:none;transition:background-color .3s,color .3s}.ds-nav-cta:hover{background:var(--color-oro,#c9a45c);color:var(--color-hoja,#090a08)}.ds-nav a:focus-visible{outline:2px solid var(--color-oro-claro,#e3c78c);outline-offset:3px}"
+    },
+    {
+      "name": "Slot Line",
+      "kind": "custom",
+      "refersTo": "slot-line",
+      "description": "Signature reservation row: time, handwritten names, free seats; free lines are the primary action, the open line turns ember.",
+      "html": "<div class=\"ds-ledger\"><div class=\"ds-ledger-head\"><span>Turno</span><span>Anotados</span><span class=\"r\">Lugares</span></div><button class=\"ds-line\"><span class=\"ds-line-time\">21:00</span><span class=\"ds-line-names\"><span>Cabral <i>4</i></span><span>Molina <i>2</i></span></span><span class=\"ds-line-seats\"><b>6</b><em>anotarme</em></span></button><button class=\"ds-line is-open\"><span class=\"ds-line-time\">21:30</span><span class=\"ds-line-names\"><span>Lucía <i>2</i></span></span><span class=\"ds-line-seats\"><b>3</b><em>anotándote</em></span></button></div>",
+      "css": ".ds-ledger{background:#090a08;padding:16px 24px;font-family:var(--font-texto),'Spectral',Georgia,serif;}.ds-ledger-head{display:grid;grid-template-columns:5.5rem 1fr 6.5rem;gap:12px;color:#c9a45c;font-size:.85rem;font-variant-caps:all-small-caps;letter-spacing:.08em;border-bottom:3px double color-mix(in oklab,#c9a45c 62%,transparent);padding-bottom:8px}.ds-ledger-head .r{text-align:right}.ds-line{display:grid;grid-template-columns:5.5rem 1fr 6.5rem;gap:12px;align-items:center;width:100%;min-height:3.9rem;padding:8px 0;background:transparent;border:0;border-bottom:1px solid color-mix(in oklab,#c9a45c 30%,transparent);text-align:left;cursor:pointer;color:#ece4d2;transition:background-color .3s}.ds-line:hover{background:color-mix(in oklab,#c9a45c 6%,transparent)}.ds-line:focus-visible{outline:2px solid #e3c78c;outline-offset:3px}.ds-line-time{font-family:var(--font-display),'Bodoni Moda',Georgia,serif;font-size:1.7rem;line-height:1;font-variant-numeric:lining-nums tabular-nums}.ds-line-names{display:flex;gap:16px;font-family:var(--font-mano),'La Belle Aurore',cursive;font-size:1.3rem;color:#bdb4a1;white-space:nowrap;overflow:hidden}.ds-line-names i{font-family:var(--font-texto),'Spectral',serif;font-style:normal;font-size:.85rem;color:#8f8879;margin-left:6px}.ds-line-seats{display:flex;flex-direction:column;align-items:flex-end;line-height:1}.ds-line-seats b{font-weight:400;font-size:1.6rem;color:#e3c78c;font-variant-numeric:lining-nums tabular-nums}.ds-line-seats em{margin-top:4px;font-size:.8rem;color:#bdb4a1}.ds-line.is-open{background:color-mix(in oklab,#e2622b 9%,transparent)}.ds-line.is-open .ds-line-time,.ds-line.is-open em{color:#f2894f}"
+    },
+    {
+      "name": "Pasted Photo",
+      "kind": "card",
+      "refersTo": "",
+      "description": "Every photograph: soft lift, four paper corners, slight tilt, pencil caption.",
+      "html": "<figure class=\"ds-photo\"><div class=\"ds-photo-paste\"><span class=\"c tl\"></span><span class=\"c tr\"></span><span class=\"c bl\"></span><span class=\"c br\"></span><div class=\"ds-photo-img\"></div></div><figcaption>la parrilla grande, a las siete</figcaption></figure>",
+      "css": ".ds-photo{width:260px;margin:24px;rotate:1.5deg}.ds-photo-paste{position:relative;box-shadow:0 1px 1px rgb(0 0 0/.5),0 10px 24px -8px rgb(0 0 0/.75)}.ds-photo-img{aspect-ratio:3/2;background:linear-gradient(160deg,#3a2414,#120b06 60%,#e2622b33)}.ds-photo .c{position:absolute;width:1.6rem;height:1.6rem;background:linear-gradient(135deg,#2b2c25 0%,#17181400 160%),#131410;filter:drop-shadow(0 1px 1.5px rgb(0 0 0/.7));z-index:2}.ds-photo .tl{top:-.35rem;left:-.35rem;clip-path:polygon(0 0,100% 0,0 100%)}.ds-photo .tr{top:-.35rem;right:-.35rem;clip-path:polygon(0 0,100% 0,100% 100%)}.ds-photo .bl{bottom:-.35rem;left:-.35rem;clip-path:polygon(0 0,100% 100%,0 100%)}.ds-photo .br{bottom:-.35rem;right:-.35rem;clip-path:polygon(100% 0,100% 100%,0 100%)}.ds-photo figcaption{margin-top:12px;padding:0 4px;font-family:var(--font-mano),'La Belle Aurore',cursive;font-size:1.15rem;color:#bdb4a1;text-align:right}"
+    },
+    {
+      "name": "Reservation Stamp",
+      "kind": "custom",
+      "refersTo": "stamp-code",
+      "description": "The maître's stamp carrying the booking code, rotated -4deg.",
+      "html": "<div class=\"ds-stamp\"><span class=\"k\">Reserva</span><span class=\"v\">ASC-RWX2</span></div>",
+      "css": ".ds-stamp{display:inline-block;rotate:-4deg;border:2px solid #c9a45c;border-radius:3px;padding:12px 20px;text-align:center;color:#e3c78c;font-family:var(--font-texto),'Spectral',Georgia,serif;}.ds-stamp .k{display:block;font-size:.8rem;font-variant-caps:all-small-caps;letter-spacing:.08em}.ds-stamp .v{display:block;margin-top:4px;font-size:1.45rem;line-height:1;font-weight:500;letter-spacing:.06em;font-variant-numeric:lining-nums tabular-nums}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Maître's Book",
+    "overview": "Every surface is a page of the house's reservation book. Bottle-green bookcloth (the tela) is the cover and binding; black album pages (the hoja) carry the content; gold ink rules the columns and prints the heads; white pencil writes the names; photographs are pasted in with paper corners. The reader books by writing on tonight's free line, and the staff panel is the same book read by night. Nothing floats above the book: no cards, no hero overlay, no detached widgets.\n\nThe density is that of a working ledger: ruled lines at a steady interval, tabular numerals, short italic notes in the margin. Display type is a high-contrast Didone used large and sparingly; text is a bookish serif; handwriting appears only where a person would actually write. Color is almost entirely black, green and gold. One ember orange, the brasa, marks what is live right now.\n\nMotion is ink and pages: exponential ease-out, nothing bounces. Names are drawn on with a clip reveal, numerals cross-fade in place, the code lands like a stamp. With reduced motion the written state is shown directly.",
+    "keyCharacteristics": [
+      "Cloth frames page: green tela at the edges, black hoja inside, a shaded gutter on two-page spreads.",
+      "Gold rules, not boxes: single hairlines between rows, a double rule under column heads.",
+      "Three voices of type: Didone for words, Spectral for reading and figures, handwriting for names and captions.",
+      "Lining tabular figures for every time, count, price and code.",
+      "Square-cornered stamped controls; only icon buttons are round.",
+      "Ember for the active state only."
+    ],
+    "rules": [
+      {
+        "name": "The Ember Rule",
+        "body": "Brasa means \"this is live or needs attention now\": the open line, today, a full turn, an error, a destructive confirmation. It never decorates, never fills a button at rest, never appears in imagery-adjacent ornament.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two-Rule Rule",
+        "body": "Lines are gold at 30% (regla) or 62% (regla-fuerte). Column and section heads sit on a 3px double rule of regla-fuerte; rows are separated by a 1px regla. No grey borders.",
+        "section": "colors"
+      },
+      {
+        "name": "The Ledger Figure Rule",
+        "body": "Any number a reader compares or copies (time, seats, price, phone, code, count) is set with lining tabular figures. Bodoni's hairline 1 is never used for counts.",
+        "section": "typography"
+      },
+      {
+        "name": "The Pencil Rule",
+        "body": "Handwriting is for what a person writes: names in the book, captions under pasted photos, one marginal note per page. Never for headings, labels or buttons (the one closing link is written as an invitation in the book).",
+        "section": "typography"
+      },
+      {
+        "name": "The Pasted-In Rule",
+        "body": "Photographs are always pasted: soft lift, four corners, a slight tilt, an optional pencil caption. No full-bleed images, no rounded image cards, no image overlays with text.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** frame every page in tela and set content on hoja; open spreads get the gutter shadow and page-edge offsets from 768px up.",
+      "**Do** separate rows with regla hairlines and head columns with a 3px double regla-fuerte rule.",
+      "**Do** set every time, count, price, phone and code with lining tabular figures (`.cifras`).",
+      "**Do** paste photographs with four corners, the soft lift shadow and a tilt between -2.5 and 2.5 degrees, captioned in pencil when a caption is needed.",
+      "**Do** keep controls at 3px corners and reserve circles for icon-only buttons.",
+      "**Do** use the ink ease (cubic-bezier(0.16, 1, 0.3, 1)) for state changes, and show the finished state directly under reduced motion."
+    ],
+    "donts": [
+      "**Don't** use brasa for anything that is not active, today, full, an error or destructive.",
+      "**Don't** put content in floating cards, rounded image tiles or boxed inputs; the book has rules, not containers.",
+      "**Don't** set headings, labels or buttons in the handwriting face (the closing \"anotate en el libro\" invitation is the one written link).",
+      "**Don't** set data figures in Bodoni's default numerals or in old-style figures.",
+      "**Don't** run photographs full-bleed or lay text over them.",
+      "**Don't** add grey borders or neutral shadows to rows, fields or sections.",
+      "**Don't** let anything bounce or overshoot."
+    ]
+  }
+}
